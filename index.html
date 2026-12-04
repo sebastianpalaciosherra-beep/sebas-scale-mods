@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Venta de carros a escala</title>
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+    <header class="cabecera">
+        <div class="logo-izquierda">
+            <img src="logo_tienda.svg" alt="Logo de la Tienda" class="logo-central">
+        </div>
+        <div class="titulos-centrales">
+            <h1 id="titulo-principal">Venta de carros a escala</h1>
+            <h2>Colección Exclusiva</h2>
+        </div>
+        <div class="menu-derecha">
+            <nav class="menu-principal">
+                <a href="#" onclick="verCarrito(); return false;">Ver carrito 🛒</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#video">Video</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="catalogo" class="contenedor-principal">
+        <h3 class="titulo-solo-texto">Nuestro Catálogo</h3>
+        <p class="texto-centrado">Descubre nuestra colección completa de vehículos a escala con detalles ultrarrealistas.</p>
+        
+        <div class="cuadricula-productos">
+            <article class="tarjeta-producto">
+                <img src="imagen1.jpg" alt="Ford Mustang" class="imagen-producto" />
+                <h4>Ford Mustang</h4>
+                <p class="precio">$450 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad0">Cant:</label>
+                    <input type="number" id="cantidad0" value="1" min="1" max="20">
+                </div>
+                <button id="boton0" onclick="seleccionar(0)">Seleccionar</button>
+                <p id="estado0" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen2.jpg" alt="Lamborghini Huracan Evo Spyder" class="imagen-producto" />
+                <h4>Lamborghini Huracan Evo Spyder</h4>
+                <p class="precio">$750 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad1">Cant:</label>
+                    <input type="number" id="cantidad1" value="1" min="1" max="20">
+                </div>
+                <button id="boton1" onclick="seleccionar(1)">Seleccionar</button>
+                <p id="estado1" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen3.jpg" alt="Porsche GT3 RS" class="imagen-producto" />
+                <h4>Porsche GT3 RS</h4>
+                <p class="precio">$530 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad2">Cant:</label>
+                    <input type="number" id="cantidad2" value="1" min="1" max="20">
+                </div>
+                <button id="boton2" onclick="seleccionar(2)">Seleccionar</button>
+                <p id="estado2" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen4.jpg" alt="BMW X6" class="imagen-producto" />
+                <h4>BMW X6</h4>
+                <p class="precio">$600 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad3">Cant:</label>
+                    <input type="number" id="cantidad3" value="1" min="1" max="20">
+                </div>
+                <button id="boton3" onclick="seleccionar(3)">Seleccionar</button>
+                <p id="estado3" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen5.jpg" alt="Skyline" class="imagen-producto" />
+                <h4>Skyline</h4>
+                <p class="precio">$480 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad4">Cant:</label>
+                    <input type="number" id="cantidad4" value="1" min="1" max="20">
+                </div>
+                <button id="boton4" onclick="seleccionar(4)">Seleccionar</button>
+                <p id="estado4" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen6.jpg" alt="Lamborghini Urus" class="imagen-producto" />
+                <h4>Lamborghini Urus</h4>
+                <p class="precio">$800 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad5">Cant:</label>
+                    <input type="number" id="cantidad5" value="1" min="1" max="20">
+                </div>
+                <button id="boton5" onclick="seleccionar(5)">Seleccionar</button>
+                <p id="estado5" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen7.jpg" alt="Carro F1" class="imagen-producto" />
+                <h4>Carro F1</h4>
+                <p class="precio">$550 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad6">Cant:</label>
+                    <input type="number" id="cantidad6" value="1" min="1" max="20">
+                </div>
+                <button id="boton6" onclick="seleccionar(6)">Seleccionar</button>
+                <p id="estado6" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen8.jpg" alt="Range Rover Sport" class="imagen-producto" />
+                <h4>Range Rover Sport</h4>
+                <p class="precio">$620 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad7">Cant:</label>
+                    <input type="number" id="cantidad7" value="1" min="1" max="20">
+                </div>
+                <button id="boton7" onclick="seleccionar(7)">Seleccionar</button>
+                <p id="estado7" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen9.jpg" alt="Suburban" class="imagen-producto" />
+                <h4>Suburban</h4>
+                <p class="precio">$500 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad8">Cant:</label>
+                    <input type="number" id="cantidad8" value="1" min="1" max="20">
+                </div>
+                <button id="boton8" onclick="seleccionar(8)">Seleccionar</button>
+                <p id="estado8" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen10.jpg" alt="McLaren" class="imagen-producto" />
+                <h4>McLaren</h4>
+                <p class="precio">$950 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad9">Cant:</label>
+                    <input type="number" id="cantidad9" value="1" min="1" max="20">
+                </div>
+                <button id="boton9" onclick="seleccionar(9)">Seleccionar</button>
+                <p id="estado9" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen11.jpg" alt="Mercedes-Benz Clase G" class="imagen-producto" />
+                <h4>Mercedes-Benz Clase G</h4>
+                <p class="precio">$700 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad10">Cant:</label>
+                    <input type="number" id="cantidad10" value="1" min="1" max="20">
+                </div>
+                <button id="boton10" onclick="seleccionar(10)">Seleccionar</button>
+                <p id="estado10" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen12.jpg" alt="Lancer Evolution" class="imagen-producto" />
+                <h4>Lancer Evolution</h4>
+                <p class="precio">$400 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad11">Cant:</label>
+                    <input type="number" id="cantidad11" value="1" min="1" max="20">
+                </div>
+                <button id="boton11" onclick="seleccionar(11)">Seleccionar</button>
+                <p id="estado11" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen13.jpg" alt="Ferrari 458 Italia" class="imagen-producto" />
+                <h4>Ferrari 458 Italia</h4>
+                <p class="precio">$850 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad12">Cant:</label>
+                    <input type="number" id="cantidad12" value="1" min="1" max="20">
+                </div>
+                <button id="boton12" onclick="seleccionar(12)">Seleccionar</button>
+                <p id="estado12" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen14.jpg" alt="Tesla" class="imagen-producto" />
+                <h4>Tesla</h4>
+                <p class="precio">$900 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad13">Cant:</label>
+                    <input type="number" id="cantidad13" value="1" min="1" max="20">
+                </div>
+                <button id="boton13" onclick="seleccionar(13)">Seleccionar</button>
+                <p id="estado13" class="estado-texto">No seleccionado</p>
+            </article>
+            <article class="tarjeta-producto">
+                <img src="imagen15.jpg" alt="Audi R8" class="imagen-producto" />
+                <h4>Audi R8</h4>
+                <p class="precio">$680 mxn</p>
+                <div class="control-cantidad">
+                    <label for="cantidad14">Cant:</label>
+                    <input type="number" id="cantidad14" value="1" min="1" max="20">
+                </div>
+                <button id="boton14" onclick="seleccionar(14)">Seleccionar</button>
+                <p id="estado14" class="estado-texto">No seleccionado</p>
+            </article>
+        </div>
+
+        <button class="btn-comprar" onclick="comprar()">Finalizar compra</button>
+    </section>
+
+    <section id="video" class="contenedor-video">
+        <h3 class="titulo-solo-texto">Exhibición en Acción</h3>
+        <p class="texto-centrado-video">Reproduce el siguiente video para ver los detalles de nuestras mejores piezas.</p>
+        <video src="video.mp4" controls class="video-promo">
+            Tu navegador no soporta el reproductor de video HTML5.
+        </video>
+    </section>
+
+    <footer id="contacto">
+        <div class="info-contacto">
+            <p><strong>Tienda:</strong> Sebas Scale Mods</p>
+            <p><strong>Dirección:</strong> Av. Té 950, Granjas México, Iztacalco, CDMX</p>
+            <p><strong>Contacto:</strong> <a href="mailto:sebasscalemods.tienda@gmail.com">sebasscalemods.tienda@gmail.com</a></p>
+            <p><em>Catálogo de vehículos a escala</em></p>
+        </div>
+
+        <div class="mapa-ubicacion">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.136270549492!2d-99.09459582531633!3d19.39572424564887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1fc2e3b2e7d73%3A0x627d7c677fecbdbe!2sUPIICSA!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx" width="350" height="200" style="border: 2px solid #e60000; border-radius: 8px;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </footer>
+
+    <script src="programa.js"></script>
+</body>
+</html>
